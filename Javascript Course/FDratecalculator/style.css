@@ -1,0 +1,43 @@
+body{
+    background-color: rgb(235, 235, 133);
+}
+.box{
+    width: 400px;
+    height: 450px;
+    background-color: rgb(5, 5, 59);
+    border-radius: 10px;
+    margin-left: 35%;
+    margin-top: 10%;
+   
+}
+h2{
+font-size: 2em;
+color: rgb(235, 235, 133);
+padding: 40px;
+margin-left: 30px;
+}
+.inputdiv input{
+    margin-left: 80px;
+    border-radius: 10px;
+    width: 50%;
+    font-size: 20px;
+    padding: 10px;
+}
+button{
+    margin-left: 29%;
+   margin-top: 25px;
+   width: 40%;
+   align-items: center;
+   padding: 10px;
+   border-radius: 5px;
+   background-color: rgb(235, 235, 133);
+
+}
+#result{
+    font-size:x-large;
+    background-color: rgb(5, 5, 59) ;
+    margin-top: 20px;
+    margin-left: 80px;
+    color: whitesmoke;
+    
+}

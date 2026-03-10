@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Length Convertor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="box">
+        <h2>FD Rate Calculator</h2>
+        <div class="inputdiv">
+            <input type="text" id="input" placeholder="tenure months">
+        </div>
+        <div>
+            <button type="submit" onclick="convert()">calculate</button>
+        </div>
+        <div id="result">
+         
+        </div>
+    </div>
+    <script>
+        function convert(){
+        const months=(document.getElementById("input").value)
+        let rate=0
+        if(months<3)
+            rate=5.8
+        else if(months>=3&&months<=6)
+            rate=6.5
+        else if(months>=7&&months<=9)
+            rate=6.8
+        else
+            rate=7
+        let result=document.getElementById('result')
+        result.innerHTML="your interest rate is "+rate+"%"
+        }
+    </script>
+</body>
+</html>

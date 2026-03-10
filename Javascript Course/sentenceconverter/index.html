@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentence Convertor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="box">
+        <h2>Type a Sentence</h2>
+        <div class="inputdiv">
+           <textarea name="input" id="input" cols="40" rows="10"></textarea>
+        </div>
+        <div>
+            <button type="submit" onclick="convert()">Calculate Words</button>
+        </div>
+        <div id="result">
+         
+        </div>
+    </div>
+    <script>
+        function convert(){
+        let sen = document.getElementById("input").value
+        let words = sen.convertwords
+        let result = document.getElementById("result")
+        result.innerHTML = words + " words"
+        }
+    </script>
+</body>
+</html>
